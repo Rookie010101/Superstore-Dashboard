@@ -15,10 +15,10 @@
 ## 📸 Dashboard Preview
 
 ### Page 1 — Sales Overview
-![Superstore Sales Overview](screenshots/ss_pg1.png)
+![Superstore Sales Overview](Screenshots/ss_pg1.png)
 
 ### Page 2 — Order Details
-![Order Details](screenshots/ss_pg2.png)
+![Order Details](Screenshots/ss_pg2.png)
 
 ---
 
